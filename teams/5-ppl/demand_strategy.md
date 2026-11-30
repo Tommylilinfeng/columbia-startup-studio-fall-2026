@@ -1,8 +1,17 @@
 # UnlockDrill — Demand strategy, October 19 to December 18, 2026
 
-**Team:** 5 PPL · **Goal:** 100 email signups by our December 18 planning target, and at least 20 people who complete the iPhone setup.
+**Team:** 5 PPL · **Goal:** 100 signups by our December 18 planning target, and at least 20 people who complete the iPhone setup. Until October 22 a signup was an email on the waitlist; since October 23 it is an account created on the site.
 **Pages:** homepage plus three landing pages, one per value prop (see the [live homepage](https://unlockdrill.com/)). Signups by page tell us which value prop pulls.
-**Status:** October 22 submission plan. Team roles and weekly rotation confirmed. We have not started publishing outreach posts because we are preparing the midterm presentation, post drafts, and posting calendar. Daily publishing is planned to begin October 24, after the midterm; entries below are planned, not claimed results. No platform scheduler has been configured yet. We update the post table every week and revise the math after the first two weeks of real numbers.
+**Status:** a living document, prepared for the team root from the homework 6 version; the weekly update is due before Friday class. The weekly log below is newest first. Sections 1 to 7 are the plan from October 22, with changes noted in the log.
+
+## Weekly log
+
+### Update for the week of November 30 (homework 8)
+
+- **Work completed.** On November 29 we drafted one Instagram ad, a tagged destination and a seven-day experiment card. On November 30 we tested the production web signup before paid delivery. The team confirmed $0 spent. The October posting calendar records planned activity. The November 16–29 outreach owners can add any published links or offline outreach counts they can substantiate.
+- **Traffic, November 16–29.** GA4 recorded 22 sessions and 79 events. Direct accounted for 21 sessions and GitHub referral for one. GA4 reported zero engaged sessions and zero key events in this window. There is no tagged outreach source in that breakdown, so we cannot credit those direct sessions to a particular post. [Traffic report](hw8-ad-experiment/analytics/traffic-nov16-29.jpg)
+- **Longer baseline.** From October 23 through November 29, GA4 recorded 166 sessions: 153 direct, six Google organic, three GitHub referral, two `test / social` and two `verification / test`. The report returned zero key events. The event selector offered the historical `signup` and `signup_submit` names but did not list `sign_up` for this period. We cannot infer historical account creations from the key-event total.
+- **What changes this week.** Use one tagged Meta link and keep the page and ad fixed during delivery. Count new web accounts from that campaign. The production test confirmed that the current path is landing page → Sign in → Create an account. We will read the campaign against the precommitted pass/fail rule once the seven-day window ends. [Experiment card](hw8-ad-experiment/experiment_card.md)
 
 ## 1. Who owns traffic, by week
 
@@ -112,13 +121,20 @@ Target: 100 unique, non-test signups during the 56-day October 24–December 18 
 | Useful replies in existing threads, where permitted | 40 replies | 30 | 1,200 | 1% | 12 |
 | Blog articles and cross-publications | 4 articles × 3 locations | 120 | 1,440 | 1% | 14.4 |
 | Opted-in emails forwarded to new visitors | Up to 6 sends | 50 | 300 | 1% | 3 |
-| **Total** | | | **11,340** | | **113.4** |
+| Proposed Meta ad test (added November 29) | $100, 7 days | about 166 clicks | 166 | 1% | 1.7 |
+| **Total** | | | **11,506** | | **115.1** |
+
+The ad row keeps the 1% planning rate used everywhere in this table. The [experiment card](hw8-ad-experiment/experiment_card.md) sets its own pass bar (8 signups) and predicts 5.
 
 The daily-post row includes community shares; they are not an additional traffic category. Blog traffic excludes clicks already attributed to daily social posts. Email traffic is conditional on obtaining separate update-list opt-ins; the current waitlist promises only one launch email.
 
 The assumption of 150 visitors per post is ambitious for new accounts and is not a forecast backed by results. At 50 visitors per daily post, the same scenario produces 5,740 visitors and about 57 signups at 1%. At a 0.5% signup rate, the original 11,340 visits produce about 57 signups; reaching 100 would require about 20,000 visitors. After two weeks, replace these assumptions with measured traffic and signup rates and prioritize channels producing qualified visitors.
 
 ## 7. Analytics on every page
+
+**November 30 verification.** The historical email form was replaced by account creation. The current web event is `sign_up`. We registered the existing coded event as a key event with once-per-event counting and no default monetary value. One production QA signup reached the profile. Realtime showed the ad’s tagged URL and one `sign_up` key event. We exclude the test from paid results. The screenshot establishes the received URL parameters; use session source/medium and campaign in the processed acquisition report for delivery totals. [Key-event settings](hw8-ad-experiment/analytics/key-event-configuration.jpg) · [Realtime proof](hw8-ad-experiment/analytics/realtime-tagged-visit-and-signup.jpg)
+
+The rest of this section is the October 22 setup.
 
 Google Analytics 4 is built into the site: the tag is in the HTML of the homepage, every landing page, and the thank-you page. Page views are sent on every route change. The thank-you page fires a `signup` event, and the question flow sends `practice_*` events. Signups also record the UTM source, medium, campaign, and content they came from.
 
@@ -128,10 +144,10 @@ Google Analytics 4 is built into the site: the tag is in the HTML of the homepag
 - [x] `signup` marked as a key event in GA; starred state verified October 22
 - [x] Realtime shows active visitors, `page_view`, and `signup` (screenshot saved). Lowercase test UTMs were separately verified in Supabase; GA source attribution is not claimed from this screenshot.
 
-**Verified October 22, 2026:** the supplied GA property (`560263927`, account `413039069`) was opened directly. Realtime showed 10 active users in the preceding 30 minutes, 22 `page_view` events, and 6 `signup` events. These are observed diagnostic counts that include test activity, not customer acquisition results. [Realtime evidence](evidence/ga-realtime.png).
+**Verified October 22, 2026:** the supplied GA property (`560263927`, account `413039069`) was opened directly. Realtime showed 10 active users in the preceding 30 minutes, 22 `page_view` events, and 6 `signup` events. These are observed diagnostic counts that include test activity, not customer acquisition results. [Realtime evidence](hw6-demand-plan-and-analytics/evidence/ga-realtime.png).
 
-The Recent events table had not yet populated and displayed its “within 24 hours” processing notice. Realtime was already receiving events. The existing coded event name `signup` was registered through “Create with code” and marked as a key event; the Key events table then showed its star enabled. No extra URL-based trigger was added. The default monetary value was disabled; counting remains once per event. [Key-event evidence](evidence/ga-signup-key-event.png). The configuration is verified; this does not claim earlier events were retroactively counted as key events.
+The Recent events table had not yet populated and displayed its “within 24 hours” processing notice. Realtime was already receiving events. The existing coded event name `signup` was registered through “Create with code” and marked as a key event; the Key events table then showed its star enabled. No extra URL-based trigger was added. The default monetary value was disabled; counting remains once per event. [Key-event evidence](hw6-demand-plan-and-analytics/evidence/ga-signup-key-event.png). The configuration is verified; this does not claim earlier events were retroactively counted as key events.
 
 Use distinct normalized Supabase emails as the conversion source of truth. Exclude synthetic tests, deduplicate across variants, and do not count repeat thank-you-page visits as new people. No personal email addresses are sent to GA. GA events are diagnostic funnel data; anonymous practice events are not linked to the email list.
 
-Public verification: [HTTP status and installed measurement ID for all pages](evidence/public-page-checks.json).
+Public verification: [HTTP status and installed measurement ID for all pages](hw6-demand-plan-and-analytics/evidence/public-page-checks.json).
