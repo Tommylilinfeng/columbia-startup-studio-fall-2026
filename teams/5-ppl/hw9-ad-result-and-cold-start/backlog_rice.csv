@@ -1,0 +1,8 @@
+Item,Source,Reach,Impact,Confidence,Effort,AI could help,RICE score
+Try first: 'Try a question' becomes the main button; ask for an account after the first explanation,HW7 change 2,13,2,0.8,2,,10.4
+"Prebuilt iCloud shortcut: setup goes from 8 manual steps to 3, plus a 20-second video",HW7 change 1,8,3,1.0,3,,8.0
+Reassurance line on the question screen; default frequency 'Every third open',HW7 change 4,8,1,0.8,1,,6.4
+"Funnel events: demo answered, account created, setup completed",Nov 13 update,13,1,0.8,2,AI,5.2
+"Non-iPhone banner above the fold on home, landing pages and setup",HW7 change 3,3,1,1.0,1,,3.0
+Native iPhone app through App Store review,Product PR #24,8,2,0.5,5,,1.6
+"Grow the question bank past 25, second person checks every item",Issue #8,8,2,0.5,5,AI,1.6

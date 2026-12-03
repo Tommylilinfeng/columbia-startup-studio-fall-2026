@@ -6,6 +6,52 @@
 
 ## Weekly log
 
+### Update for the week of December 4 (homework 9)
+
+> **Draft, December 2.** Owners confirm their volume and success bar **before** they start, then fill in "What happened" by Friday. Lines marked **[Team to fill]** stay blank until someone has the real number.
+
+**Channels (watering-hole exercise, Class 10). Proposed scores, for the team to confirm.** Each candidate is scored 1 to 5 on the four class questions (can we name the place, can we reach them within the rules, signal inside a week, honest reason to be there) and kept one personal channel and one one-to-many channel. Our cold start plan explains why: [cold-start-strategy.md](hw9-ad-result-and-cold-start/cold-start-strategy.md).
+
+| Channel | Place | Rules | Week signal | Honest reason | Total | Keep? |
+| --- | --- | --- | --- | --- | --- | --- |
+| Personal invites to SAT takers aged 18+ we know | 5 | 5 | 5 | 5 | 20 | Yes, personal channel |
+| One SAT community post on December 18, score release day | 4 | 3 | 3 | 4 | 14 | Yes, one-to-many channel |
+| Meta ad (homework 8 card) | 4 | 5 | 4 | 4 | 17 | On hold: not launched, $0 spent |
+| Columbia groups | 3 | 3 | 4 | 2 | 12 | No: most Columbia students aren't SAT takers |
+
+**[Team to fill: replace these with the scores from our in-class exercise, if we kept them.]**
+
+#### Channel 1: Personal invites
+
+- **Owner:** Arjun Joshi and Cody Wang
+- **Approach:** one-to-one messages to friends and contacts who are SAT takers aged 18+ (retaking in March, gap year, transfer applicants). Four-part message from Class 10. First message:
+  > "Hey [name], you mentioned you're retaking the SAT in March. I'm a Columbia student building UnlockDrill: when you open Instagram it asks you one SAT question first, then sends you right back. Would you try one question? It takes a minute: [tagged link]. If it's not useful, no worries."
+- **Tagged link:** `https://unlockdrill.com/?utm_source=dm&utm_medium=personal&utm_campaign=5ppl_unlockdrill_dec2026&utm_content=<initials-of-sender>`
+- **Volume:** **[Team to fill before starting, for example "10 messages each, Tuesday to Thursday"]**
+- **Success bar (proposed, confirm before starting):** of everyone messaged, at least 30% reply, at least 20% create an account, at least half of those answer a question. Activated = answered one question and read its explanation.
+- **Follow-up:** one follow-up after 3 to 5 days, then stop.
+
+#### Channel 2: Score release post
+
+- **Owner:** **[Team to fill]**
+- **Approach:** December 5 SAT scores come out on December 18; the next test is March 6, 2027 ([College Board](https://satsuite.collegeboard.org/scores/score-release-dates)). On December 18, one post in one community whose rules allow it: "If you're retaking in March, here's a one-question-a-day habit that doesn't need willpower," with a real question and its explanation in the post. Disclose that we're building it. **[Team to fill: which community, link to its self-promotion rule, moderator permission if needed.]**
+- **Tagged link:** `utm_source=<community>&utm_medium=social&utm_campaign=5ppl_unlockdrill_dec2026&utm_content=score_release`
+- **Volume:** one post, replies to every comment within a day.
+- **Success bar (proposed):** at least 30 sessions from the post's UTM and at least 3 accounts within 3 days.
+- **This week:** write the post and check the community's rules. It goes live December 18, so its results go in the December 18 update.
+
+#### Channel 3: Meta ad
+
+On hold. The card is committed ([experiment card](hw8-ad-experiment/experiment_card.md)), $0 spent. **[Team to decide the launch date. See the ad conflict note in [backlog.md](hw9-ad-result-and-cold-start/backlog.md).]**
+
+#### What happened by Friday, December 4
+
+| Channel | Touches | Replies or visits | Signups | Activated | Keep, change or stop |
+| --- | --- | --- | --- | --- | --- |
+| Personal invites | **[Team to fill]** | **[Team to fill]** | **[Team to fill]** | **[Team to fill]** | **[Team to fill]** |
+| Score release post | Drafted only | n/a | n/a | n/a | Posts December 18 |
+| Meta ad | 0 | 0 | 0 | 0 | On hold |
+
 ### Update for the week of November 30 (homework 8)
 
 - **Work completed.** On November 29 we drafted one Instagram ad, a tagged destination and a seven-day experiment card. On November 30 we tested the production web signup before paid delivery. The team confirmed $0 spent. The October posting calendar records planned activity. The November 16–29 outreach owners can add any published links or offline outreach counts they can substantiate.
