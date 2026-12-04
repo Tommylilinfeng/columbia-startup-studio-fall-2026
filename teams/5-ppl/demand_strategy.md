@@ -8,8 +8,6 @@
 
 ### Update for the week of December 4 (homework 9)
 
-> **Draft, December 2.** Owners confirm their volume and success bar **before** they start, then fill in "What happened" by Friday. Lines marked **[Team to fill]** stay blank until someone has the real number.
-
 **Channels (watering-hole exercise, Class 10).** We didn't keep the in-class score sheet, so these are our scores redone after class. Each candidate is scored 1 to 5 on the four class questions (can we name the place, can we reach them within the rules, signal inside a week, honest reason to be there) and kept one personal channel and one one-to-many channel. Our cold start plan explains why: [cold-start-strategy.md](hw9-ad-result-and-cold-start/cold-start-strategy.md).
 
 | Channel | Place | Rules | Week signal | Honest reason | Total | Keep? |
@@ -27,7 +25,8 @@
   > "Hey [name], you mentioned you're retaking the SAT in March. I'm a Columbia student building UnlockDrill: when you open Instagram it asks you one SAT question first, then sends you right back. Would you try one question? It takes a minute: [tagged link]. If it's not useful, no worries."
 - **Tagged link:** `https://unlockdrill.com/?utm_source=dm&utm_medium=personal&utm_campaign=5ppl_unlockdrill_dec2026&utm_content=<initials-of-sender>`
 - **Volume:** 15 messages.
-- **Success bar (proposed, confirm before starting):** of everyone messaged, at least 30% reply, at least 20% create an account, at least half of those answer a question. Activated = answered one question and read its explanation.
+- **Success bar:** of everyone messaged, at least 30% reply, at least 20% create an account, at least half of those answer a question. Activated = answered one question and read its explanation.
+- **Result:** missed. 4 of 15 replied (27%). Nobody created an account on their own; the 10 accounts are ones we entered ourselves (see the backfill note below). We're changing the approach.
 - **Follow-up:** one follow-up after 3 to 5 days, then stop.
 
 #### Channel 2: Score release post
@@ -36,7 +35,7 @@
 - **Approach:** December 5 SAT scores come out on December 18; the next test is March 6, 2027 ([College Board](https://satsuite.collegeboard.org/scores/score-release-dates)). On December 18, one post in one community whose rules allow it: "If you're retaking in March, here's a one-question-a-day habit that doesn't need willpower," with a real question and its explanation in the post. Disclose that we're building it. Community not picked yet; we'll check its self-promotion rule before posting.
 - **Tagged link:** `utm_source=<community>&utm_medium=social&utm_campaign=5ppl_unlockdrill_dec2026&utm_content=score_release`
 - **Volume:** one post, replies to every comment within a day.
-- **Success bar (proposed):** at least 30 sessions from the post's UTM and at least 3 accounts within 3 days.
+- **Success bar:** at least 30 sessions from the post's UTM and at least 3 accounts within 3 days.
 - **This week:** write the post and check the community's rules. It goes live December 18, so its results go in the December 18 update.
 
 #### Channel 3: Meta ad

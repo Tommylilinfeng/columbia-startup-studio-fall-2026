@@ -1,7 +1,5 @@
 # UnlockDrill (5 PPL): Backlog, ranked
 
-> **Draft, December 2.** Scores are our first pass. Change any number you disagree with in [backlog_rice.csv](backlog_rice.csv) and re-sort.
-
 **Framework:** RICE, with the Class 10 scales. Score = Reach × Impact × Confidence ÷ Effort.
 
 **What "impact" means for us:** more people reach the aha moment (one question and its explanation at a moment they'd otherwise scroll) and come back to it. Signups alone don't count.
