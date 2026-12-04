@@ -1,6 +1,6 @@
 # UnlockDrill (5 PPL): Ad experiment card
 
-Pre-launch draft, November 30. Our team is still collecting contributions toward the $100 ad budget. The campaign is saved as an unpublished draft with $0 spent. We plan to launch on Monday after everyone returns from Thanksgiving break, once the budget is funded. Finalize sections 1–8 on the class PR before the scheduled start, then freeze them. Record the seven-day result in section 9 for HW9.
+Written November 30. The team split the $100 budget, and the campaign was submitted to Meta on December 3. On December 4, when homework 9 was due, the ads were still in Meta's review with $0 spent. Section 9 records that status; we'll replace it with the seven-day result after delivery ends.
 
 ---
 
@@ -28,7 +28,7 @@ At least 8% of visitors from a Meta ad shown to US SAT takers aged 18 to 20, who
 - **The question this platform can answer:** do visitors sign up?
 - **Campaign objective:** Traffic, optimized for link clicks
 - **Budget:** $100 as a lifetime (total) budget
-- **Proposed schedule:** November 30 at 10:00 AM to December 7 at 10:00 AM, Eastern. Owner to confirm the actual seven-day window in Ads Manager before launch and update the card if it changes.
+- **Schedule:** submitted December 3. The seven days start when Meta approves the ads and delivery begins.
 - **Ad link:** `https://unlockdrill.com/for/scrollers/?utm_source=meta&utm_medium=paid&utm_campaign=5ppl_unlockdrill_adtest_nov2026&utm_content=scrollers_v1`
 - **What counts as a signup:** an account created on unlockdrill.com (the create-account form succeeds, which fires the Google Analytics `sign_up` event) in the web stream, with session source `meta`, medium `paid`, and campaign `5ppl_unlockdrill_adtest_nov2026`. Accounts made by our team for testing are excluded.
 - **Where we read signups from:** Google Analytics 4, `sign_up` events by session source, medium and campaign. We cross-check against new accounts in our database (Supabase) created between the start and end dates, excluding team test accounts.
@@ -58,14 +58,14 @@ The thresholds below use the course template’s 166-click planning row. Compare
 
 The only reasons to touch the ads mid-test: tracking is broken, the ad is disapproved, or spend is running over budget. Nothing else.
 
-- **Owner of the ad account and this card:** Awaiting the name of the teammate responsible for Ads Manager and billing.
+- **Owner of the ad account and this card:** Yicheng Ying runs Ads Manager. The team split the $100 budget.
 
 ## 9. Result
 
-Fill in after the end date (homework 9).
+Status on December 4 (homework 9 due date). The ads were submitted December 3 and were still in Meta's review, so nothing had been delivered yet. [Ads Manager screenshot, December 4](../hw9-ad-result-and-cold-start/ad-result-screenshots/ads-manager-2026-12-04-in-review.png)
 
-- **Impressions:** ___ **Clicks:** ___ **Click rate:** ___%
-- **Signups:** ___ **Signup rate:** ___%
-- **Spend:** $___ **Cost per signup:** $___
-- **Call:** PASS / FAIL / UNCLEAR
-- **Did we do what section 7 said?**
+- **Impressions:** 0 **Clicks:** 0 **Click rate:** n/a
+- **Signups:** 0 **Signup rate:** n/a
+- **Spend:** $0.00 **Cost per signup:** n/a
+- **Call:** UNCLEAR. No meaningful data yet: the ads hadn't started delivering. We read the result once, after the seven days end, as section 6 says.
+- **Did we do what section 7 said?** Not yet. There's no result to act on. We're holding `/for/scrollers` and `/signin` fixed until the run ends, so backlog item 1 ("Try first") waits until then.
