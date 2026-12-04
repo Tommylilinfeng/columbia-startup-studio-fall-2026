@@ -30,7 +30,7 @@ Items 6 and 7 tie. We put the App Store first because Kushaan is already doing i
 
 ## Committed outside the ranking
 
-- **Public metrics endpoint for the class leaderboard** (Arjun Joshi, Cody Wang). Live since December 3. It's not a user feature, but it's a course requirement. Its first version counted every email in the database (31); we're fixing it to count only real users (1 on December 4). See [cold-start-strategy.md](cold-start-strategy.md), section 5.
+- **Public metrics endpoint for the class leaderboard** (Arjun Joshi, Cody Wang). Live since December 3. It's not a user feature, but it's a course requirement. Its first version counted every email in the database (31), including team and test rows; we're fixing it to report 11 (1 self-signup + 10 backfilled early testers). See [cold-start-strategy.md](cold-start-strategy.md), section 5.
 
 ## What we're not building, and why
 
