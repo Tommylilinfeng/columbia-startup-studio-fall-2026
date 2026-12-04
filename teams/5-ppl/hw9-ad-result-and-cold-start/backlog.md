@@ -26,7 +26,7 @@ Items 6 and 7 tie. We put the App Store first because Kushaan is already doing i
 
 **#1 is starred:** it reaches every visitor, it's cheap, and it lets people who later get stuck in setup (like P6) see why setup is worth finishing. Item 2 has the biggest per-person impact; it's the next build after #1.
 
-**Ad conflict, decided.** The [experiment card](../hw8-ad-experiment/experiment_card.md) freezes `/for/scrollers` and `/signin` for the 7 days the ad runs, and item 1 changes both pages. The ad launched December 2 and runs through December 9, so item 1 ships after it ends.
+**Ad conflict, decided.** The [experiment card](../hw8-ad-experiment/experiment_card.md) freezes `/for/scrollers` and `/signin` for the 7 days the ad runs, and item 1 changes both pages. The ad launched December 3 and runs through December 10, so item 1 ships after it ends.
 
 ## Committed outside the ranking
 

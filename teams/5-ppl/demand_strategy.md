@@ -16,7 +16,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Personal invites to SAT takers aged 18+ we know | 5 | 5 | 5 | 5 | 20 | Yes, personal channel |
 | One SAT community post on December 18, score release day | 4 | 3 | 3 | 4 | 14 | Yes, one-to-many channel |
-| Meta ad (homework 8 card) | 4 | 5 | 4 | 4 | 17 | Yes: launched December 2 |
+| Meta ad (homework 8 card) | 4 | 5 | 4 | 4 | 17 | Yes: launched December 3 |
 | Columbia groups | 3 | 3 | 4 | 2 | 12 | No: most Columbia students aren't SAT takers |
 
 
@@ -41,7 +41,7 @@
 
 #### Channel 3: Meta ad
 
-Launched December 2 as described in the [experiment card](hw8-ad-experiment/experiment_card.md). It runs seven days, through December 9, so the numbers below are partial; we read the full result against the card's pass/fail rule after it ends. The card freezes `/for/scrollers` and `/signin` while it runs, so backlog item 1 waits until then (see [backlog.md](hw9-ad-result-and-cold-start/backlog.md)).
+Launched December 3 as described in the [experiment card](hw8-ad-experiment/experiment_card.md). It runs seven days, through December 10. After one day there's no meaningful data yet; we read the full result against the card's pass/fail rule after it ends. The card freezes `/for/scrollers` and `/signin` while it runs, so backlog item 1 waits until then (see [backlog.md](hw9-ad-result-and-cold-start/backlog.md)).
 
 #### What happened by Friday, December 4
 
@@ -49,7 +49,7 @@ Launched December 2 as described in the [experiment card](hw8-ad-experiment/expe
 | --- | --- | --- | --- | --- | --- |
 | Personal invites | 15 messages | 4 replies | 10, all entered by us (backfilled; see below) | Not recorded | Change |
 | Score release post | Drafted only | n/a | n/a | n/a | Posts December 18 |
-| Meta ad (launched December 2) | **[From Ads Manager: impressions]** | **[From Ads Manager: link clicks]** | **[Team to fill]** | **[Team to fill]** | Running until December 9 |
+| Meta ad (launched December 3) | No meaningful data yet | No meaningful data yet | No meaningful data yet | No meaningful data yet | Running until December 10 |
 
 Users on December 4: **11**. One signed up in the iPhone app on their own and finished a lesson; 10 are early testers who used UnlockDrill before it had accounts and whom we backfilled. The other 20 emails in our database are team accounts and October test rows; see [cold-start-strategy.md](hw9-ad-result-and-cold-start/cold-start-strategy.md), section 5.
 
