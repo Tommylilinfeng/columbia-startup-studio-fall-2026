@@ -4,7 +4,7 @@
 
 **What "impact" means for us:** more people reach the aha moment (one question and its explanation at a moment they'd otherwise scroll) and come back to it. Signups alone don't count.
 
-**Inputs:** where our 6 homework 7 testers got stuck, the four changes we committed to in our [usability synthesis](../hw7-usability-testing/usability_synthesis.md), and our own backlog (product repo issues and the native iPhone app in product PR #24).
+**Inputs:** where our 6 homework 7 testers got stuck, the four changes we committed to in our [usability synthesis](../hw7-usability-testing/usability_synthesis.md), and our own backlog (product repo issues and the native iPhone app in product PRs #24 to #28).
 
 **Reach scale, for us:** 13 = every visitor to the site, 8 = every iPhone user who tries setup, 3 = non-iPhone visitors only.
 
@@ -17,7 +17,7 @@
 | 3 | **Say it's safe, up front.** One line under each question: "Skip anytime. Right or wrong, you go straight back to {app}." Make "Every third open" the default. | P2 looked for Skip before reading and asked whether a wrong answer locked TikTok. P2 and P4 both lowered the frequency to avoid stress. | 8 | 1 | 80% | 1 | **6.4** | |
 | 4 | **Funnel events.** Track demo answered → account created → setup completed in Google Analytics. | We can't tell whether items 1 and 2 work without it. From November 16 to 29, GA4 showed 22 sessions and 0 key events, so we have no funnel today. | 13 | 1 | 80% | 2 | **5.2** | Yes: once events flow, have AI read the funnel by UTM source and flag the biggest drop each week. We check its numbers against GA4. |
 | 5 | **Non-iPhone banner.** Above the fold on home, landing pages and setup: automatic questions need an iPhone, but you can still practice here. | P5 (Android) signed up before finding out the automation was iPhone-only. One tester, but it's a hard blocker and a 1-point fix. | 3 | 1 | 100% | 1 | **3.0** | |
-| 6 | **Native iPhone app through App Store review.** | Built and merged (product PR #24), tested in the simulator only. It gives lessons and a mistake journal, but it can't show a question when Instagram opens, which is our core promise. Confidence is 50% because no tester has used it. | 8 | 2 | 50% | 5 | **1.6** | |
+| 6 | **Native iPhone app through App Store review.** | Built and merged (product PR #24). On December 3 we added Apple Screen Time blocking (product PRs #25 to #28): opening a chosen app such as Instagram shows an UnlockDrill screen, "Get my question" opens one question, and the app then unlocks for a time the student picks. That delivers our core promise without the Shortcuts setup where testers stalled. TestFlight builds were uploaded December 3. Confidence is 50% because no outside tester has used it yet. | 8 | 2 | 50% | 5 | **1.6** | |
 | 7 | **Grow the question bank past 25,** with a second person checking every item. | Someone who opens Instagram many times a day sees several questions a day even at "every third open," so 25 questions start repeating within days. No tester has used it long enough to run out, so this matters after activation is fixed. | 8 | 2 | 50% | 5 | **1.6** | Yes: AI drafts questions and explanations in our style guide; a teammate checks every answer and explanation before it ships. |
 
 Items 6 and 7 tie. We put the App Store first because Kushaan is already doing it this week.
