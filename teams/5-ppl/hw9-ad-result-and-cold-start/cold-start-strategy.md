@@ -23,7 +23,7 @@ With no network, the "hard side" is the user we struggle to get all the way to a
 
 Specific people, not demographics:
 
-- **P2 and P3 from homework 7.** Both finished setup unaided and reached the aha moment (minutes 9 and 8). They're the profile we want more of: iPhone, already studying, comfortable following steps. **[Team to fill: did either keep the automation on after the session? Ask them this week.]**
+- **P2 and P3 from homework 7.** Both finished setup unaided and reached the aha moment (minutes 9 and 8). They're the profile we want more of: iPhone, already studying, comfortable following steps.
 - **P1 and P4 from homework 7.** Both reached the aha moment but needed help in setup. They're the test of our setup fix: if they can finish it alone after the prebuilt shortcut ships, setup is fixed.
 - **The people Arjun and Cody are inviting this week.** 11 people, mostly students Arjun works with; 8 of them use an iPhone. We don't name them here. **[Team to confirm: all 11 are 18 or older.]**
 - **The teachers and tutors we contacted in November** (weekly update, November 13). They don't use the product themselves, but each one knows SAT takers. We contacted 2; 1 works with students aged 18 and over.
