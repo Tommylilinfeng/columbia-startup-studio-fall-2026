@@ -25,8 +25,8 @@ Specific people, not demographics:
 
 - **P2 and P3 from homework 7.** Both finished setup unaided and reached the aha moment (minutes 9 and 8). They're the profile we want more of: iPhone, already studying, comfortable following steps. **[Team to fill: did either keep the automation on after the session? Ask them this week.]**
 - **P1 and P4 from homework 7.** Both reached the aha moment but needed help in setup. They're the test of our setup fix: if they can finish it alone after the prebuilt shortcut ships, setup is fixed.
-- **The people Arjun and Cody are inviting this week.** **[Team to fill: how many people, how each one knows us (for example "4 friends retaking the SAT in March"), and how many have an iPhone. Initials only.]**
-- **The teachers and tutors we contacted in November** (weekly update, November 13). They don't use the product themselves, but each one knows SAT takers. **[Team to fill: how many, and which ones work with students aged 18 and over.]**
+- **The people Arjun and Cody are inviting this week.** 11 people, mostly students Arjun works with; 8 of them use an iPhone. We don't name them here. **[Team to confirm: all 11 are 18 or older.]**
+- **The teachers and tutors we contacted in November** (weekly update, November 13). They don't use the product themselves, but each one knows SAT takers. We contacted 2; 1 works with students aged 18 and over.
 
 Course rule: we recruit only people aged 18 and over. Retakers, gap-year students and transfer applicants are where adult SAT takers are.
 
@@ -45,8 +45,8 @@ Honest "good product" caveat: we're not there until setup works without help (se
 
 | Strategy | Action this week | Owner | What happened |
 | --- | --- | --- | --- |
-| Piggyback | Personal invites to friends and contacts who are SAT takers aged 18+. Each message follows the class four-part shape: something specific about them, who we are, one small ask ("try one question, 1 minute"), an easy out. Link tagged `utm_source=dm&utm_medium=personal&utm_campaign=5ppl_unlockdrill_dec2026`. | Arjun Joshi, Cody Wang | **[Team to fill by Friday: messages sent, replies, signups, how many finished setup.]** |
-| Event-driven | Prepare a December 18 "scores are out, retaking in March?" message and post it the day scores release, in one community that allows it and in our personal channels, pointing to the "Try a question" flow. Write the message and pick the community this week; read that community's self-promotion rules before posting. | **[Team to fill]** | **[Team to fill: community picked, rule checked (link), draft written yes/no.]** |
+| Piggyback | Personal invites to friends and contacts who are SAT takers aged 18+. Each message follows the class four-part shape: something specific about them, who we are, one small ask ("try one question, 1 minute"), an easy out. Link tagged `utm_source=dm&utm_medium=personal&utm_campaign=5ppl_unlockdrill_dec2026`. | Arjun Joshi, Cody Wang | 15 messages sent, 4 replies. We entered 10 people ourselves (see section 5). Setup completion wasn't recorded. We're changing the approach. |
+| Event-driven | Prepare a December 18 "scores are out, retaking in March?" message and post it the day scores release, in one community that allows it and in our personal channels, pointing to the "Try a question" flow. Write the message and pick the community this week; read that community's self-promotion rules before posting. | Not decided yet | Owner and community not decided as of December 4. |
 
 What we will not do: offer discounts or rewards to get signups (Class 10 anti-pattern 4). We also won't post the same link in many places at once; one community at a time, rules read first.
 
@@ -61,7 +61,7 @@ What we will not do: offer discounts or rewards to get signups (Class 10 anti-pa
 | 8 | Our own accounts: team testing and the App Store review demo account. | No |
 | 12 | Test rows from October 22, when we checked that the signup form saved to the database. | No |
 
-**The backfill.** People were testing UnlockDrill before it had account creation, so their use left no account behind. When signup shipped, we messaged those testers to create accounts. Many didn't reply, so we entered their details ourselves, dated to when each one started testing, and marked the rows `manual-import` in the database. We count them because they used the product, but they did not sign up through the product themselves, and their earlier use isn't recorded in our database. **[Team to fill: how many testers we messaged, how many replied, how many we entered ourselves.]**
+**The backfill.** People were testing UnlockDrill before it had account creation, so their use left no account behind. When signup shipped, we messaged those testers to create accounts. Many didn't reply, so we entered their details ourselves, dated to when each one started testing, and marked the rows `manual-import` in the database. We count them because they used the product, but they did not sign up through the product themselves, and their earlier use isn't recorded in our database. We messaged 15 testers, 4 replied, and we entered 10 ourselves.
 
 **Why our activity numbers look low.** Only one path records practice to our database: the web question page that the Shortcut opens. The iPhone app saves progress to the account only when the person is signed in. The backfilled testers' use and our own testing (simulator, signed-out, local builds) aren't recorded anywhere we can count. That's another reason backlog item 4 (funnel events) matters.
 

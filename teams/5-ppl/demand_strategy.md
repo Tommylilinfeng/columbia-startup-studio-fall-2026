@@ -10,16 +10,15 @@
 
 > **Draft, December 2.** Owners confirm their volume and success bar **before** they start, then fill in "What happened" by Friday. Lines marked **[Team to fill]** stay blank until someone has the real number.
 
-**Channels (watering-hole exercise, Class 10). Proposed scores, for the team to confirm.** Each candidate is scored 1 to 5 on the four class questions (can we name the place, can we reach them within the rules, signal inside a week, honest reason to be there) and kept one personal channel and one one-to-many channel. Our cold start plan explains why: [cold-start-strategy.md](hw9-ad-result-and-cold-start/cold-start-strategy.md).
+**Channels (watering-hole exercise, Class 10).** We didn't keep the in-class score sheet, so these are our scores redone after class. Each candidate is scored 1 to 5 on the four class questions (can we name the place, can we reach them within the rules, signal inside a week, honest reason to be there) and kept one personal channel and one one-to-many channel. Our cold start plan explains why: [cold-start-strategy.md](hw9-ad-result-and-cold-start/cold-start-strategy.md).
 
 | Channel | Place | Rules | Week signal | Honest reason | Total | Keep? |
 | --- | --- | --- | --- | --- | --- | --- |
 | Personal invites to SAT takers aged 18+ we know | 5 | 5 | 5 | 5 | 20 | Yes, personal channel |
 | One SAT community post on December 18, score release day | 4 | 3 | 3 | 4 | 14 | Yes, one-to-many channel |
-| Meta ad (homework 8 card) | 4 | 5 | 4 | 4 | 17 | On hold: not launched, $0 spent |
+| Meta ad (homework 8 card) | 4 | 5 | 4 | 4 | 17 | Yes: launched December 2 |
 | Columbia groups | 3 | 3 | 4 | 2 | 12 | No: most Columbia students aren't SAT takers |
 
-**[Team to fill: replace these with the scores from our in-class exercise, if we kept them.]**
 
 #### Channel 1: Personal invites
 
@@ -27,14 +26,14 @@
 - **Approach:** one-to-one messages to friends and contacts who are SAT takers aged 18+ (retaking in March, gap year, transfer applicants). Four-part message from Class 10. First message:
   > "Hey [name], you mentioned you're retaking the SAT in March. I'm a Columbia student building UnlockDrill: when you open Instagram it asks you one SAT question first, then sends you right back. Would you try one question? It takes a minute: [tagged link]. If it's not useful, no worries."
 - **Tagged link:** `https://unlockdrill.com/?utm_source=dm&utm_medium=personal&utm_campaign=5ppl_unlockdrill_dec2026&utm_content=<initials-of-sender>`
-- **Volume:** **[Team to fill before starting, for example "10 messages each, Tuesday to Thursday"]**
+- **Volume:** 15 messages.
 - **Success bar (proposed, confirm before starting):** of everyone messaged, at least 30% reply, at least 20% create an account, at least half of those answer a question. Activated = answered one question and read its explanation.
 - **Follow-up:** one follow-up after 3 to 5 days, then stop.
 
 #### Channel 2: Score release post
 
-- **Owner:** **[Team to fill]**
-- **Approach:** December 5 SAT scores come out on December 18; the next test is March 6, 2027 ([College Board](https://satsuite.collegeboard.org/scores/score-release-dates)). On December 18, one post in one community whose rules allow it: "If you're retaking in March, here's a one-question-a-day habit that doesn't need willpower," with a real question and its explanation in the post. Disclose that we're building it. **[Team to fill: which community, link to its self-promotion rule, moderator permission if needed.]**
+- **Owner:** not decided yet (December 4).
+- **Approach:** December 5 SAT scores come out on December 18; the next test is March 6, 2027 ([College Board](https://satsuite.collegeboard.org/scores/score-release-dates)). On December 18, one post in one community whose rules allow it: "If you're retaking in March, here's a one-question-a-day habit that doesn't need willpower," with a real question and its explanation in the post. Disclose that we're building it. Community not picked yet; we'll check its self-promotion rule before posting.
 - **Tagged link:** `utm_source=<community>&utm_medium=social&utm_campaign=5ppl_unlockdrill_dec2026&utm_content=score_release`
 - **Volume:** one post, replies to every comment within a day.
 - **Success bar (proposed):** at least 30 sessions from the post's UTM and at least 3 accounts within 3 days.
@@ -42,15 +41,15 @@
 
 #### Channel 3: Meta ad
 
-On hold. The card is committed ([experiment card](hw8-ad-experiment/experiment_card.md)), $0 spent. **[Team to decide the launch date. See the ad conflict note in [backlog.md](hw9-ad-result-and-cold-start/backlog.md).]**
+Launched December 2 as described in the [experiment card](hw8-ad-experiment/experiment_card.md). It runs seven days, through December 9, so the numbers below are partial; we read the full result against the card's pass/fail rule after it ends. The card freezes `/for/scrollers` and `/signin` while it runs, so backlog item 1 waits until then (see [backlog.md](hw9-ad-result-and-cold-start/backlog.md)).
 
 #### What happened by Friday, December 4
 
 | Channel | Touches | Replies or visits | Signups | Activated | Keep, change or stop |
 | --- | --- | --- | --- | --- | --- |
-| Personal invites | **[Team to fill]** | **[Team to fill]** | **[Team to fill]** | **[Team to fill]** | **[Team to fill]** |
+| Personal invites | 15 messages | 4 replies | 10, all entered by us (backfilled; see below) | Not recorded | Change |
 | Score release post | Drafted only | n/a | n/a | n/a | Posts December 18 |
-| Meta ad | 0 | 0 | 0 | 0 | On hold |
+| Meta ad (launched December 2) | **[From Ads Manager: impressions]** | **[From Ads Manager: link clicks]** | **[Team to fill]** | **[Team to fill]** | Running until December 9 |
 
 Users on December 4: **11**. One signed up in the iPhone app on their own and finished a lesson; 10 are early testers who used UnlockDrill before it had accounts and whom we backfilled. The other 20 emails in our database are team accounts and October test rows; see [cold-start-strategy.md](hw9-ad-result-and-cold-start/cold-start-strategy.md), section 5.
 
