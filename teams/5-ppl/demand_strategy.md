@@ -52,6 +52,8 @@ On hold. The card is committed ([experiment card](hw8-ad-experiment/experiment_c
 | Score release post | Drafted only | n/a | n/a | n/a | Posts December 18 |
 | Meta ad | 0 | 0 | 0 | 0 | On hold |
 
+Real users on December 4: **1** (signed up in the iPhone app and finished a lesson). The other 30 emails in our database are team accounts, October test rows and backfilled early testers; see [cold-start-strategy.md](hw9-ad-result-and-cold-start/cold-start-strategy.md), section 5.
+
 ### Update for the week of November 30 (homework 8)
 
 - **Work completed.** On November 29 we drafted one Instagram ad, a tagged destination and a seven-day experiment card. On November 30 we tested the production web signup before paid delivery. The team confirmed $0 spent. The October posting calendar records planned activity. The November 16–29 outreach owners can add any published links or offline outreach counts they can substantiate.

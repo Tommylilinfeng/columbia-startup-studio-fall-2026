@@ -49,3 +49,20 @@ Honest "good product" caveat: we're not there until setup works without help (se
 | Event-driven | Prepare a December 18 "scores are out, retaking in March?" message and post it the day scores release, in one community that allows it and in our personal channels, pointing to the "Try a question" flow. Write the message and pick the community this week; read that community's self-promotion rules before posting. | **[Team to fill]** | **[Team to fill: community picked, rule checked (link), draft written yes/no.]** |
 
 What we will not do: offer discounts or rewards to get signups (Class 10 anti-pattern 4). We also won't post the same link in many places at once; one community at a time, rules read first.
+
+## 5. Where our user count stands (December 4)
+
+**We have 1 real user.** Our database holds 31 email addresses, and 30 of them don't count:
+
+| Count | What it is | Counts as a user? |
+| --- | --- | --- |
+| **1** | An outside person who created an account in the iPhone app on December 3 and finished one lesson. | **Yes.** Signed up themselves and did the core action once. |
+| 8 | Our own accounts: team testing and the App Store review demo account. | No |
+| 12 | Test rows from October 22, when we checked that the signup form saved to the database. | No |
+| 10 | Backfilled entries (see below). | No |
+
+**The backfill.** People were testing UnlockDrill before it had account creation. When signup shipped, we messaged those testers to create accounts. Many didn't reply, so we entered their details ourselves, dated to when each one started, and marked the rows `manual-import` in the database. They didn't sign up themselves and we have no activity from them on record, so we don't count them. **[Team to fill: how many testers we messaged, how many replied.]**
+
+**Why our activity numbers look low.** Only one path records practice to our database: the web question page that the Shortcut opens. The iPhone app saves progress to the account only when the person is signed in. Our own testing (simulator, signed-out, local builds) isn't recorded anywhere we can count. That's another reason backlog item 4 (funnel events) matters.
+
+**Leaderboard.** Our endpoint ([api-metrics.md](../api-metrics.md)) returned `signups: 31` on December 4 because it counted every email in both tables. We're changing it to count only the first row of the table above.
